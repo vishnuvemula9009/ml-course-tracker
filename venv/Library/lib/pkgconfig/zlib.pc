@@ -1,0 +1,13 @@
+prefix=F:/Ml course tracker/venv/Library
+exec_prefix=F:/Ml course tracker/venv/Library
+libdir=F:/Ml course tracker/venv/Library/lib
+sharedlibdir=F:/Ml course tracker/venv/Library/lib
+includedir=F:/Ml course tracker/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
